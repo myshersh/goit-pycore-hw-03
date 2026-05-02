@@ -19,6 +19,7 @@ def get_days_from_today(date):
         print("Помилка: Неправильний формат дати!")
         return None
 
-# Перевірка
-print("Різниця у днях:", get_days_from_today("2021-10-09"))
-print("Помилковий формат:", get_days_from_today("10-09-2021"))
+if __name__ == "__main__":
+    # Перевірка
+    print("Різниця у днях:", get_days_from_today("2021-10-09"))
+    print("Помилковий формат:", get_days_from_today("10-09-2021"))

@@ -13,6 +13,7 @@ def get_numbers_ticket(min, max, quantity):
     
     return numbers
 
-# Перевірка
-lottery_numbers = get_numbers_ticket(1, 50, 6)
-print("Ваші лотерейні числа:", lottery_numbers)
+if __name__ == "__main__":
+    # Перевірка
+    lottery_numbers = get_numbers_ticket(1, 50, 6)
+    print("Ваші лотерейні числа:", lottery_numbers)
